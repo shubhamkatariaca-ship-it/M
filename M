@@ -1,0 +1,7 @@
+<!DOCTYPE html><html><body style="background:black;color:#0f0;font-family:monospace;margin:20%">
+<span id=t></span><span>|</span>
+<script>
+let s="Will you be my Valentine? 💚",i=0;
+setInterval(()=>{if(i<s.length)t.innerHTML+=s[i++]},90);
+</script>
+</body></html>
